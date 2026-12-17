@@ -10,10 +10,14 @@ What I work on:
 - Custom web apps, internal tools and APIs
 - Applied AI: LLMs, RAG and agents, tested for cost and limits before they reach a client
 - Security reviews and hardening for small businesses
+- Authentication and access control: X.509 and JWT, OAuth 2.0, role-based access, audit logging
 
 Stack: Python, TypeScript, React, PostgreSQL, Linux.
 
-Most of my work is in private repositories. The stats below include them.
+Most of my work is in private repositories. The stats below include them. Public ones:
+
+- [fse-gateway-auth](https://github.com/LucaSaba111/fse-gateway-auth): JWT authentication for the Italian FSE 2.0 gateway, with X.509-signed tokens, claim validation and a hardened verifier
+- [Epicode](https://github.com/LucaSaba111/Epicode): labs and reports from the Epicode Cybersecurity Analyst course (networking, penetration testing, SOC tools, malware analysis)
 
 <img src="metrics.svg" alt="GitHub stats for LucaSaba111, private repositories included" width="480">
 
